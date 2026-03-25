@@ -29,3 +29,5 @@ This project was developed to practice desktop application development and under
 
 ## ⚠️ Note
 This project focuses on UI and application logic. Data is currently handled locally for demonstration purposes.
+
+### 🖼️ Preview Images
